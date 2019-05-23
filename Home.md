@@ -12,7 +12,7 @@ Openfirewall是一个基于Linux的防火墙发行版系统，支持Intel x86_64
 
    - 网页代理
 
-   - URL过滤
+   - URL网址过滤
 
 - 安全防护
 
