@@ -2,14 +2,33 @@ Openfirewall是一个基于Linux的防火墙发行版系统，支持Intel x86_64
 
 *支持的功能列表：*
 
-流量控制
+- 防火墙策略
 
-网页代理
+   - 端口过滤
 
-IPS防攻击
+   - 流量控制
 
-IPSec VPN
+- 上网行为管理
 
-SSL VPN
+   - 网页代理
 
-URL过滤
+   - URL过滤
+
+- 安全防护
+
+   - IPS防攻击
+
+- 网络服务
+
+   - DNS服务
+
+   - DHCP服务
+
+- 虚拟专用网
+
+   - IPSec VPN
+
+   - SSL VPN
+
+
+- 日志服务
