@@ -26,11 +26,20 @@ Openfirewall是一个基于Linux的防火墙发行版系统，支持Intel x86_64
 
    - DHCP服务
 
+   - 路由
+
 - 虚拟专用网
 
    - IPSec VPN
 
    - SSL VPN
 
+- 接口管理
+
+   - VLAN
+
+   - 网桥
+
+   - 聚合接口 
 
 - 日志服务
