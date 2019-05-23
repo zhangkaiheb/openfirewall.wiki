@@ -14,6 +14,8 @@ Openfirewall是一个基于Linux的防火墙发行版系统，支持Intel x86_64
 
    - URL网址过滤
 
+   - 网址分类过滤
+
 - 安全防护
 
    - IPS防攻击
